@@ -60,7 +60,8 @@ h1 {
 }
 
 .player-card,
-.prize-shelf {
+.prize-shelf,
+.request-card {
   background: var(--card);
   border: 3px solid var(--accent-2);
   border-radius: 12px;
